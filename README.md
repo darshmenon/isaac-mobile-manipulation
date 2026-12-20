@@ -2,6 +2,10 @@
 
 A TidyBot (mobile base with a 7-joint arm and a gripper) that drives to a table and picks up a cube: Nav2 plans the base motion in MuJoCo, an inverse-kinematics routine moves the arm. A second part replays the MuJoCo motion in Isaac Sim (RTX) so it can be drawn in a real-looking room.
 
+![TidyBot picking a cube in a room](docs/tidybot_isaac_room.gif)
+
+Robot renders in Isaac RTX, replaying a MuJoCo run. Isaac does not simulate the robot here, and nothing is learned.
+
 ## Status (read this first)
 
 - **What runs:** the MuJoCo part runs on the CPU (ROS 2 Humble, Nav2, MuJoCo 3.x, software rendering). One clean run was kept after many reruns; the result file `result.json` says whether the cube ended on the target.
